@@ -2,7 +2,7 @@
 
 > **Deprecated.** StarRupture now covers what this plugin did, so it is no longer maintained and does not load on the current game build. The source stays here for reference.
 
-A [StarRupture ModLoader](https://github.com/AlienXAXS/StarRupture-ModLoader) plugin that stops your base
+A [StarRupture ModLoader](https://github.com/StarRupture-ModLoader/StarRupture-ModLoader) plugin that stops your base
 trickling in one building at a time after a level load.
 
 ## The problem
@@ -167,8 +167,8 @@ recording the address.
 ## Requirements
 
 - Visual Studio 2022 (MSVC v143, C++20)
-- [StarRupture-Game-SDK](https://github.com/AlienXAXS/StarRupture-Game-SDK)
-- [StarRupture-Plugin-SDK](https://github.com/AlienXAXS/StarRupture-Plugin-SDK) (interface v63)
+- [StarRupture-Game-SDK](https://github.com/StarRupture-ModLoader/StarRupture-Game-SDK)
+- [StarRupture-Plugin-SDK](https://github.com/StarRupture-ModLoader/StarRupture-Plugin-SDK) (interface v63)
 - StarRupture with ModLoader installed
 
 Both SDKs are consumed from **sibling checkouts**:
